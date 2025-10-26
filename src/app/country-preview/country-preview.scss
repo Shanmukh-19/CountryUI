@@ -1,0 +1,29 @@
+.preview {
+  display: flex;
+  gap: 2rem;
+  background-color: #2b3945;
+  padding: 2rem;
+  border-radius: 8px;
+  color: #ffffff;
+
+  img {
+    width: 300px;
+    height: auto;
+    border-radius: 4px;
+  }
+
+  .details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
+}

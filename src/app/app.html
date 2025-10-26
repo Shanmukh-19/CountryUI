@@ -1,0 +1,14 @@
+<div class = "header">
+<app-search-bar (search)="onSearch($event)"></app-search-bar>
+<app-region-filter (filter)="onFilter($event)"></app-region-filter>
+</div>
+
+<div class="grid">
+  <app-country-card
+    *ngFor="let country of filteredCountries"
+    [country]="country"
+    (click)="loadPreview(country.countryName)">
+  </app-country-card>
+</div>
+
+<app-country-preview *ngIf="selectedPreview" [preview]="selectedPreview"></app-country-preview>

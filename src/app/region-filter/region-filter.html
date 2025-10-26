@@ -1,0 +1,4 @@
+<select (change)="onSelect($event)">
+  <option value="">Filter by Region</option>
+  <option *ngFor="let region of regions" [value]="region">{{ region }}</option>
+</select>
